@@ -1,10 +1,10 @@
 {
   "reportVersion": 1,
   "generatedAt": {
-    "isoUtc": "2026-11-29T02:51:14.505Z",
-    "zoned": "2026-11-29 10:51:14 (Asia/Shanghai)"
+    "isoUtc": "2026-12-02T17:15:25.554Z",
+    "zoned": "2026-12-03 01:15:25 (Asia/Shanghai)"
   },
-  "dateFolder": "2026-11-29",
+  "dateFolder": "2026-12-03",
   "timeZone": {
     "kind": "iana",
     "id": "Asia/Shanghai"

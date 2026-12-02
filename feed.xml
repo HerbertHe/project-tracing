@@ -2,30 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <title>项目追踪日报</title>
   <id>https://ibert.me/project-tracing/</id>
-  <updated>2026-12-01T10:25:07.527Z</updated>
+  <updated>2026-12-02T17:15:25.554Z</updated>
   <link rel="self" href="https://ibert.me/project-tracing/feed.xml"/>
   <link rel="alternate" href="https://ibert.me/project-tracing/"/>
+  <entry>
+    <id>https://ibert.me/project-tracing/2026-12-03/report.md</id>
+    <title>项目追踪日报 2026-12-03</title>
+    <updated>2026-12-02T17:15:25.554Z</updated>
+    <link href="https://ibert.me/project-tracing/2026-12-03/report.md"/>
+    <summary type="text">检测到以下项目有更新，需要重点关注跟进：SkillHub Cli 更新追踪。</summary>
+    <content type="text">检测到以下项目有更新，需要重点关注跟进：SkillHub Cli 更新追踪。</content>
+  </entry>
   <entry>
     <id>https://ibert.me/project-tracing/2026-12-01/report.md</id>
     <title>项目追踪日报 2026-12-01</title>
     <updated>2026-12-01T10:25:07.527Z</updated>
     <link href="https://ibert.me/project-tracing/2026-12-01/report.md"/>
-    <summary type="text">检测到以下项目有更新，需要重点关注跟进：SkillHub Cli 更新追踪。</summary>
-    <content type="text">检测到以下项目有更新，需要重点关注跟进：SkillHub Cli 更新追踪。</content>
-  </entry>
-  <entry>
-    <id>https://ibert.me/project-tracing/2026-11-30/report.md</id>
-    <title>项目追踪日报 2026-11-30</title>
-    <updated>2026-11-30T03:09:15.223Z</updated>
-    <link href="https://ibert.me/project-tracing/2026-11-30/report.md"/>
-    <summary type="text">检测到以下项目有更新，需要重点关注跟进：SkillHub Cli 更新追踪。</summary>
-    <content type="text">检测到以下项目有更新，需要重点关注跟进：SkillHub Cli 更新追踪。</content>
-  </entry>
-  <entry>
-    <id>https://ibert.me/project-tracing/2026-11-29/report.md</id>
-    <title>项目追踪日报 2026-11-29</title>
-    <updated>2026-11-29T02:51:14.505Z</updated>
-    <link href="https://ibert.me/project-tracing/2026-11-29/report.md"/>
     <summary type="text">检测到以下项目有更新，需要重点关注跟进：SkillHub Cli 更新追踪。</summary>
     <content type="text">检测到以下项目有更新，需要重点关注跟进：SkillHub Cli 更新追踪。</content>
   </entry>
