@@ -1,0 +1,28 @@
+{
+  "reportVersion": 1,
+  "generatedAt": {
+    "isoUtc": "2026-12-05T03:21:52.572Z",
+    "zoned": "2026-12-05 11:21:52 (Asia/Shanghai)"
+  },
+  "dateFolder": "2026-12-05",
+  "timeZone": {
+    "kind": "iana",
+    "id": "Asia/Shanghai"
+  },
+  "timeZoneLabel": "Asia/Shanghai",
+  "language": "zh-CN",
+  "entryCount": 1,
+  "entries": [
+    {
+      "kind": "version",
+      "name": "SkillHub Cli 更新追踪",
+      "versionUrl": "https://skillhub-1388575217.cos.ap-guangzhou.myqcloud.com/version.json",
+      "basicVersion": "2026.3.18",
+      "remoteRaw": "",
+      "remoteVersion": "",
+      "compareResult": "same",
+      "hasUpdate": false,
+      "error": "fetch failed"
+    }
+  ]
+}
